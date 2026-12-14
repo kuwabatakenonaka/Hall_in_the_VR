@@ -58,5 +58,5 @@
 - [Blenderでの壁モデル制作](https://github.com/mocokichi/mokokichi_wall_blender)
 
 
-## 注意
-- ゲームのコード自体は講義の終了時に消し飛びました
+## 注意事項
+本プロジェクトのソースコードは、講義終了時に削除したため、現在は公開していません。
